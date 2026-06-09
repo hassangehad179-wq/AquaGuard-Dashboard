@@ -1,0 +1,6 @@
+streamlit
+numpy
+seaborn
+matplotlib
+opencv-python-headless
+requests
